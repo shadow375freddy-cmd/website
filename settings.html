@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="bg">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Настройки – Ръководство за Visual Studio Code</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="header-main">
+      <img class="logo" src="resources/logo-modified.png" alt="VS Code Logo" />
+      <div class="header-text">
+        <h1>Ръководство за Visual Studio Code</h1>
+        <p class="tagline">
+          Най-добрият редактор за програмиране за начинаещи
+        </p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Начало</a></li>
+        <li><a href="gallery.html">Галерия</a></li>
+        <li><a href="extensions.html">Разширения</a></li>
+        <li><a href="settings.html" class="active">Настройки</a></li>
+        <li><a href="contacts.html">Контакт</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="text-section">
+      <h2>Отваряне на настройките</h2>
+      <p>
+        В Visual Studio Code настройките се отварят от менюто
+        <strong>File → Preferences → Settings</strong> (или
+        <strong>Code → Preferences → Settings</strong> на macOS), или с
+        клавишната комбинация <kbd>Ctrl+,</kbd> (Windows/Linux) и
+        <kbd>Cmd+,</kbd> (macOS). Отваря се таб с графичен интерфейс, където
+        можете да търсите по име на настройка и да променяте стойностите.
+      </p>
+      <h3>Потребителски и работна среда настройки</h3>
+      <ul>
+        <li>
+          <strong>User (User Settings):</strong> важат за всички проекти и
+          папки на вашия акаунт.
+        </li>
+        <li>
+          <strong>Workspace (Workspace Settings):</strong> важат само за
+          текущата отворена папка; полезни за различни размери на табове,
+          линтери или форматиране по проект. Работните настройки се записват в
+          папката на проекта във файл <code>.vscode/settings.json</code>.
+        </li>
+      </ul>
+    </div>
+
+    <div class="text-section" style="margin-top: 2rem">
+      <h2>Често използвани настройки</h2>
+      <p>
+        В таблицата по-долу са дадени реални имена на настройки в VS Code
+        (както се показват в търсенето в Settings). Стойностите по
+        подразбиране и препоръките са в съответствие с текущата работа на
+        редактора.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Настройка</th>
+            <th>Стойност по подразбиране</th>
+            <th>Обяснение / препоръка</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Editor: Font Size</td>
+            <td>14</td>
+            <td>
+              Размер на шрифта в редактиращата област. Често се избира между
+              14 и 18 за по-добра четимост.
+            </td>
+          </tr>
+          <tr>
+            <td>Editor: Font Family</td>
+            <td>Зависи от ОС</td>
+            <td>
+              Шрифт за кода. Популярни избори: „Consolas“, „Fira Code“,
+              „JetBrains Mono“ (последните поддържат лигатури ако е включено
+              Editor: Font Ligatures).
+            </td>
+          </tr>
+          <tr>
+            <td>Editor: Word Wrap</td>
+            <td>off</td>
+            <td>
+              „on“ пренася дълги редове на следващия ред вместо хоризонтално
+              превъртане.
+            </td>
+          </tr>
+          <tr>
+            <td>Editor: Tab Size</td>
+            <td>4</td>
+            <td>
+              Колко интервала за един таб при форматиране и при натискане на
+              Tab. За JavaScript/HTML често се използва 2.
+            </td>
+          </tr>
+          <tr>
+            <td>Editor: Format On Save</td>
+            <td>false</td>
+            <td>
+              Ако е true, при запазване файлът се форматира автоматично
+              (изисква инсталирано разширение за форматиране за дадения език,
+              напр. Prettier).
+            </td>
+          </tr>
+          <tr>
+            <td>Editor: Minimap Enabled</td>
+            <td>true</td>
+            <td>
+              Показва или скрива мини-картата вдясно в редактора. Може да я
+              изключите за по-малко разсейване.
+            </td>
+          </tr>
+          <tr>
+            <td>Editor: Line Numbers</td>
+            <td>on</td>
+            <td>
+              „on“, „off“ или „relative“ (номерация спрямо текущия ред).
+            </td>
+          </tr>
+          <tr>
+            <td>Files: Auto Save</td>
+            <td>off</td>
+            <td>
+              „off“, „afterDelay“, „onFocusChange“ или „onWindowChange“.
+              „afterDelay“ запазва след кратко забавяне след спиране на
+              писане.
+            </td>
+          </tr>
+          <tr>
+            <td>Workbench: Color Theme</td>
+            <td>Default Dark+</td>
+            <td>
+              Цветова тема на интерфейса. Промяна от
+              <strong>File → Preferences → Color Theme</strong> или
+              <kbd>Ctrl+K Ctrl+T</kbd> / <kbd>Cmd+K Cmd+T</kbd>.
+            </td>
+          </tr>
+          <tr>
+            <td>Workbench: Icon Theme</td>
+            <td>Default</td>
+            <td>
+              Тема за иконите в изгледа за файлове (например „Material Icon
+              Theme“ след инсталиране на разширението).
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-section" style="margin-top: 2rem">
+      <h2>Цветова тема и клавишни комбинации</h2>
+      <p>
+        Цветовата тема се сменя бързо от
+        <strong>File → Preferences → Color Theme</strong> или с
+        <kbd>Ctrl+K</kbd> следвано от <kbd>Ctrl+T</kbd> (на macOS:
+        <kbd>Cmd+K</kbd> следвано от <kbd>Cmd+T</kbd>). Можете да инсталирате
+        допълнителни теми като разширения от Marketplace (напр. „One Dark
+        Pro“, „Dracula“).
+      </p>
+      <p>
+        Клавишните комбинации се променят от
+        <strong>File → Preferences → Keyboard Shortcuts</strong> или
+        <kbd>Ctrl+K Ctrl+S</kbd> (macOS: <kbd>Cmd+K Cmd+S</kbd>). Там можете
+        да търсите команда и да зададете или промените клавиш за нея.
+      </p>
+      <h3>Редактиране на settings.json</h3>
+      <p>
+        Напредналите потребители могат да редактират настройките директно като
+        JSON: от Command Palette (<kbd>Ctrl+Shift+P</kbd> /
+        <kbd>Cmd+Shift+P</kbd>) потърсете „Preferences: Open User Settings
+        (JSON)“ или „Preferences: Open Workspace Settings (JSON)“.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Учебен проект - 12 клас ПП. Всички права запазени.</p>
+    <p>Разработено с учебни цели</p>
+  </footer>
+</body>
+
+</html>

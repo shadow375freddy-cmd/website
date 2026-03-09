@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="bg">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Разширения – Ръководство за Visual Studio Code</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="header-main">
+      <img class="logo" src="resources/logo-modified.png" alt="VS Code Logo" />
+      <div class="header-text">
+        <h1>Ръководство за Visual Studio Code</h1>
+        <p class="tagline">
+          Най-добрият редактор за програмиране за начинаещи
+        </p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Начало</a></li>
+        <li><a href="gallery.html">Галерия</a></li>
+        <li><a href="extensions.html" class="active">Разширения</a></li>
+        <li><a href="settings.html">Настройки</a></li>
+        <li><a href="contacts.html">Контакт</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="text-section">
+      <h2>Какво са разширенията?</h2>
+      <p>
+        Разширенията са добавки, които разширяват възможностите на Visual
+        Studio Code. Те се инсталират от вградения
+        <strong>Extensions Marketplace</strong> и могат да добавят поддръжка
+        за нови езици, подсветка на синтаксис, IntelliSense, дебъгери, теми,
+        форматиране на код и интеграции с външни инструменти. VS Code идва с
+        вградена поддръжка за JavaScript, TypeScript, HTML и CSS; за
+        останалите езици обикновено се инсталира официалното разширение.
+      </p>
+      <h3>Как да отворите и инсталирате разширение</h3>
+      <ol>
+        <li>
+          Отворете панела за разширения: кликнете върху иконата с квадратчета
+          в лентата отляво или натиснете
+          <kbd>Ctrl+Shift+X</kbd> (Windows/Linux) /
+          <kbd>Cmd+Shift+X</kbd> (macOS).
+        </li>
+        <li>
+          В полето за търсене въведете името на разширението или езика (напр.
+          „Python“, „Java“).
+        </li>
+        <li>
+          Изберете разширение от списъка и натиснете <strong>Install</strong>.
+          След инсталиране то се активира веднага.
+        </li>
+      </ol>
+      <h3>Управление на разширения</h3>
+      <ul>
+        <li>
+          <strong>Деактивиране:</strong> В панела с разширения отворете
+          разширението и натиснете „Disable“.
+        </li>
+        <li>
+          <strong>Деинсталиране:</strong> „Uninstall“ при съответното
+          разширение.
+        </li>
+        <li>
+          <strong>Обновяване:</strong> Наличните актуализации се показват в
+          панела; може да обновите всички от иконата за обновяване или от меню
+          <strong>View → Command Palette</strong> → „Extensions: Check for
+          Extension Updates“.
+        </li>
+      </ul>
+    </div>
+
+    <div class="text-section" style="margin-top: 2rem">
+      <h2>Препоръчани разширения за начинаещи</h2>
+      <p>
+        Следващата таблица съдържа популярни и надеждни разширения за Visual
+        Studio Code. Всички са от официалния Marketplace и са подходящи за
+        различни езици и задачи.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Разширение</th>
+            <th>Издател</th>
+            <th>Назначение</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Python</td>
+            <td>Microsoft</td>
+            <td>
+              Поддръжка за Python: подсветка, IntelliSense, дебъгване,
+              Jupyter, линтери и форматиране (Pylance е вградено в
+              инсталацията).
+            </td>
+          </tr>
+          <tr>
+            <td>JavaScript (ES6) code snippets</td>
+            <td>charalampos karypidis</td>
+            <td>Снипети за JavaScript за по-бързо писане на код.</td>
+          </tr>
+          <tr>
+            <td>Live Server</td>
+            <td>Ritwick Dey</td>
+            <td>
+              Стартира локален сървър и презарежда браузъра при промяна на
+              HTML/CSS/JS – удобно за уеб разработка.
+            </td>
+          </tr>
+          <tr>
+            <td>Prettier - Code formatter</td>
+            <td>Prettier</td>
+            <td>
+              Автоматично форматиране на JavaScript, TypeScript, HTML, CSS,
+              JSON и др. при запазване (ако е включено Format on Save).
+            </td>
+          </tr>
+          <tr>
+            <td>ESLint</td>
+            <td>Microsoft</td>
+            <td>
+              Интегрира ESLint в редактора – показва грешки и предупреждения
+              за стил и качество на JavaScript/TypeScript код.
+            </td>
+          </tr>
+          <tr>
+            <td>GitLens</td>
+            <td>GitKraken</td>
+            <td>
+              Показва кой е променил всеки ред, кога и защо; улеснява прегледа
+              на историята на Git.
+            </td>
+          </tr>
+          <tr>
+            <td>Error Lens</td>
+            <td>Alexander</td>
+            <td>
+              Показва грешките и предупрежденията директно на реда в
+              редактора, не само в панела Problems.
+            </td>
+          </tr>
+          <tr>
+            <td>C/C++</td>
+            <td>Microsoft</td>
+            <td>
+              Поддръжка за C и C++: IntelliSense, дебъгване и навигация по
+              код.
+            </td>
+          </tr>
+          <tr>
+            <td>C#</td>
+            <td>Microsoft</td>
+            <td>
+              Поддръжка за C# и .NET: подсветка, IntelliSense, дебъгване и
+              рефакторинг.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-section" style="margin-top: 2rem">
+      <h2>Разширения по език и среда</h2>
+      <p>
+        В Marketplace можете да филтрирате по категория (например „Programming
+        Languages“, „Snippets“, „Themes“). За всеки популярен език обикновено
+        има официално или широко използвано разширение – например:
+      </p>
+      <ul>
+        <li>
+          <strong>Python</strong> – разширението „Python“ от Microsoft е
+          стандартният избор.
+        </li>
+        <li>
+          <strong>Java</strong> – „Extension Pack for Java“ от Microsoft
+          включва всичко необходимо за разработка на Java.
+        </li>
+        <li>
+          <strong>PHP</strong> – „PHP Intelephense“ или „PHP IntelliSense“ за
+          подсветка и автодопълване.
+        </li>
+        <li>
+          <strong>Интерфейс език</strong> – потърсете „Language Packs“ и
+          инсталирайте езиковия пакет за интерфейса.
+        </li>
+      </ul>
+      <h3>Полезни клавишни комбинации</h3>
+      <ul>
+        <li>
+          <kbd>Ctrl+Shift+X</kbd> / <kbd>Cmd+Shift+X</kbd> – отваря панела с
+          разширения.
+        </li>
+        <li>
+          <kbd>Ctrl+Shift+P</kbd> / <kbd>Cmd+Shift+P</kbd> – Command Palette
+          (оттук можете да търсите команди, включително за разширения).
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Учебен проект - 12 клас ПП. Всички права запазени.</p>
+    <p>Разработено с учебни цели</p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="bg">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакт – Ръководство за Visual Studio Code</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="header-main">
+      <img class="logo" src="resources/logo-modified.png" alt="VS Code Logo" />
+      <div class="header-text">
+        <h1>Ръководство за Visual Studio Code</h1>
+        <p class="tagline">
+          Най-добрият редактор за програмиране за начинаещи
+        </p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Начало</a></li>
+        <li><a href="gallery.html">Галерия</a></li>
+        <li><a href="extensions.html">Разширения</a></li>
+        <li><a href="settings.html">Настройки</a></li>
+        <li><a href="contacts.html" class="active">Контакт</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="text-section" style="margin-bottom: 2rem">
+      <h2>Свържете се с нас</h2>
+      <p>
+        Използвайте формата по-долу, за да ни изпратите отзив или въпрос
+        относно ръководството за Visual Studio Code. Ще се постараем да
+        отговорим възможно най-бързо.
+      </p>
+    </div>
+
+    <form>
+      <h3>Форма за обратна връзка</h3>
+      <label for="name">Име:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="experience">Ниво на опит:</label>
+      <select id="experience" name="experience">
+        <option value="beginner">Начинаещ</option>
+        <option value="intermediate">Средно ниво</option>
+        <option value="advanced">Напреднал</option>
+      </select>
+
+      <label for="feedback">Коментар:</label>
+      <textarea id="feedback" name="feedback" rows="5" placeholder="Какво мислите за VS Code?"></textarea>
+
+      <button type="submit">Изпрати отзив</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Учебен проект - 12 клас ПП. Всички права запазени.</p>
+    <p>Разработено с учебни цели</p>
+  </footer>
+</body>
+
+</html>
